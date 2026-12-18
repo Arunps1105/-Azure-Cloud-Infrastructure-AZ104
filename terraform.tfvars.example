@@ -1,0 +1,5 @@
+subscription_id    = "REPLACE_WITH_SANDBOX_SUBSCRIPTION_ID"
+prefix             = "ipsrlab"
+storage_name       = "replaceuniquename"
+ssh_public_key     = "REPLACE_WITH_RSA_PUBLIC_KEY"
+notification_email = "replace@example.com"

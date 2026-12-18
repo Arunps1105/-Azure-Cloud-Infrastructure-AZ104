@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+*.zip
+IPSR-AZ104/
+.env
+*.pem
+*.key
+crash.log
+*.tfvars.json
+*.tfstate.d/
+.terraformrc
+credentials.tfrc.json
